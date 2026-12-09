@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Origin / Gateway / Destination Occupation Classifications"
+version: "3.0.0"
+date-released: "2026-12-10"
+type: dataset
+authors:
+  - name: "Opportunity@Work"
+license: CC-BY-4.0
+repository-code: "https://github.com/Opportunity-Work/Origin_Gateway_Destination"
+keywords:
+  - occupations
+  - OCC2010
+  - SOC
+  - career pathways
+  - economic mobility
+  - STARs
+  - labor market
+preferred-citation:
+  type: dataset
+  title: "Origin / Gateway / Destination Occupation Classifications"
+  authors:
+    - name: "Opportunity@Work"
+  year: 2026
+  url: "https://github.com/Opportunity-Work/Origin_Gateway_Destination"
+references:
+  - type: report
+    title: "Changing Routes to Opportunity"
+    authors:
+      - name: "Opportunity@Work"
+    year: 2026

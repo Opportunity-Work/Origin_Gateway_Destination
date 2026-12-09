@@ -1,0 +1,10 @@
+.DS_Store
+~$*
+*.gdoc
+*.gsheet
+*.gslides
+.Rproj.user
+.Rhistory
+.RData
+.httr-oauth
+.quarto

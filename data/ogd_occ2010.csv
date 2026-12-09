@@ -1,0 +1,475 @@
+"occ2010","occ2010_title","category","total","stars","pct_star","ba","pct_ba","nat_medwage","wageg","pct_fte"
+10,"chief executives and legislators","Destination",1680.735,423.078,0.252,1230.515,0.732,65.89,"high-wage",0.934
+20,"general and operations managers","Gateway",1443.143,728.193,0.505,667.012,0.462,36.31,"upper-wage",0.96
+40,"advertising and promotions managers","Destination",60.264,11.599,0.192,47.641,0.791,41.16,"upper-wage",0.94
+50,"marketing and sales managers","Destination",1275.892,330.016,0.259,930.637,0.729,46.05,"upper-wage",0.946
+60,"public relations and fundraising managers","Unclassified",136.616,17.226,0.126,118.425,0.867,41.46,"upper-wage",0.944
+100,"administrative services managers","Destination",213.404,110.483,0.518,94.263,0.442,35.05,"middle-wage",0.947
+110,"computer and information systems managers","Destination",687.299,179.198,0.261,503.878,0.733,58.7,"high-wage",0.967
+120,"financial managers","Destination",1524.565,517.061,0.339,988.427,0.648,43.37,"upper-wage",0.962
+135,"compensation and benefits managers","Destination",23.555,7.021,0.298,16.267,0.691,40.68,"upper-wage",0.967
+136,"human resources managers","Destination",306.542,84.569,0.276,217.306,0.709,45.61,"upper-wage",0.966
+137,"training and development managers","Destination",78.853,27.916,0.354,50.244,0.637,40.6,"upper-wage",0.962
+140,"industrial production managers","Destination",334.814,154.257,0.461,167.636,0.501,40.9,"upper-wage",0.973
+150,"purchasing managers","Destination",271.941,90.767,0.334,176.884,0.65,43.35,"upper-wage",0.968
+160,"transportation, storage, and distribution managers","Gateway",353.729,216.244,0.611,120.154,0.34,29.08,"middle-wage",0.959
+205,"farmers, ranchers, and other agricultural managers","Origin",552.338,339.676,0.615,148.713,0.269,21.16,"middle-wage",0.886
+220,"construction managers","Destination",1149.143,658.221,0.573,395.382,0.344,38.59,"upper-wage",0.942
+230,"education administrators","Destination",1050.293,173.868,0.166,866.048,0.825,36.17,"upper-wage",0.938
+300,"architectural and engineering managers","Destination",247.247,39.885,0.161,205.94,0.833,71.93,"high-wage",0.977
+310,"food service managers","Gateway",855.695,558.014,0.652,220.457,0.258,22.3,"middle-wage",0.906
+330,"gaming managers","Unclassified",,,,,,,,
+340,"lodging managers","Destination",122.903,63.383,0.516,53.032,0.431,27.12,"middle-wage",0.926
+350,"medical and health services managers","Destination",857.269,294.316,0.343,550.087,0.642,38.53,"upper-wage",0.948
+360,"natural sciences managers","Unclassified",39.824,3.795,0.095,35.916,0.902,43.4,"upper-wage",0.96
+410,"property, real estate, and community association managers","Gateway",630.041,329.904,0.524,273.774,0.435,30.16,"middle-wage",0.857
+420,"social and community service managers","Destination",520.182,133.591,0.257,377.654,0.726,31.36,"middle-wage",0.924
+425,"emergency management directors","Unclassified",20.615,7.362,0.357,12.841,0.623,41.13,"upper-wage",0.953
+430,"miscellaneous managers, including funeral service managers and postmasters and mail superintendents","Gateway",6059.234,2206.239,0.364,3677.664,0.607,42.95,"upper-wage",0.939
+500,"agents and business managers of artists, performers, and athletes","Destination",56.808,15.693,0.276,40.158,0.707,33.21,"middle-wage",0.885
+510,"buyers and purchasing agents, farm products","Unclassified",8.089,3.319,0.41,3.75,0.464,31.65,"middle-wage",0.963
+520,"wholesale and retail buyers, except farm products","Origin",203.687,121.273,0.595,71.164,0.349,21.37,"middle-wage",0.818
+530,"purchasing agents, except wholesale, retail, and farm products","Gateway",323.613,162.187,0.501,152.132,0.47,31.35,"middle-wage",0.951
+540,"claims adjusters, appraisers, examiners, and investigators","Gateway",386.07,194.183,0.503,187.068,0.485,30.77,"middle-wage",0.964
+565,"compliance officers","Destination",359.274,123.474,0.344,230.988,0.643,36.81,"upper-wage",0.956
+600,"cost estimators","Destination",174.219,104.045,0.597,64.908,0.373,35.85,"middle-wage",0.949
+630,"human resources workers","Gateway",1028.118,344.622,0.335,669.634,0.651,34.55,"middle-wage",0.942
+640,"compensation, benefits, and job analysis specialists","Destination",75.525,31.189,0.413,43.065,0.57,30.09,"middle-wage",0.967
+650,"training and development specialists","Destination",195.427,88.672,0.454,102.373,0.524,32.82,"middle-wage",0.923
+700,"logisticians","Gateway",223.813,115.695,0.517,101.99,0.456,28.75,"middle-wage",0.962
+710,"management analysts","Destination",1129.302,227.51,0.201,891.208,0.789,47.6,"upper-wage",0.873
+725,"meeting, convention, and event planners","Destination",143.956,40.776,0.283,100.336,0.697,29.01,"middle-wage",0.842
+726,"fundraisers","Unclassified",82.624,7.715,0.093,74.283,0.899,40.85,"upper-wage",0.924
+735,"market research analysts and marketing specialists","Destination",481.04,88.712,0.184,387.656,0.806,39.77,"upper-wage",0.889
+740,"business operations specialists, all other","Gateway",693.015,285.183,0.412,384.256,0.554,30.32,"middle-wage",0.907
+800,"accountants and auditors","Destination",1700.11,192.547,0.113,1507.563,0.887,38.45,"upper-wage",0.912
+810,"appraisers and assessors of real estate","Destination",82.267,33.441,0.406,47.174,0.573,29.42,"middle-wage",0.873
+820,"budget analysts","Unclassified",52.581,10.285,0.196,42.106,0.801,41.57,"upper-wage",0.964
+830,"credit analysts","Destination",37.914,10.568,0.279,27.289,0.72,32.71,"middle-wage",0.976
+840,"financial analysts","Destination",352.236,41.922,0.119,307.572,0.873,44.22,"upper-wage",0.96
+850,"personal financial advisors","Destination",503.162,93.214,0.185,406.432,0.808,49.36,"upper-wage",0.941
+860,"insurance underwriters","Destination",125.505,43.416,0.346,81.406,0.649,38.55,"upper-wage",0.973
+900,"financial examiners","Unclassified",21.429,4.426,0.207,16.916,0.789,47.86,"upper-wage",0.95
+910,"credit counselors and loan officers","Gateway",339.668,154.901,0.456,180.673,0.532,34.43,"middle-wage",0.954
+930,"tax examiners and collectors, and revenue agents","Unclassified",67.096,28.755,0.429,37.681,0.562,30.4,"middle-wage",0.948
+940,"tax preparers","Destination",109.315,45.995,0.421,60.952,0.558,29.04,"middle-wage",0.791
+950,"financial specialists, all other","Destination",102.797,34.229,0.333,67.408,0.656,38.31,"upper-wage",0.94
+1005,"computer and information research scientists","Unclassified",30.807,1.678,0.054,28.667,0.931,62,"high-wage",0.935
+1006,"computer systems analysts","Gateway",662.943,181.016,0.273,476.482,0.719,41.26,"upper-wage",0.963
+1007,"information security analysts","Destination",235.473,66.779,0.284,166.286,0.706,53.01,"upper-wage",0.967
+1010,"computer programmers","Destination",259.597,72.869,0.281,183.911,0.708,48.04,"upper-wage",0.923
+1020,"software developers, applications and systems software","Destination",2327.472,317.888,0.137,1992.684,0.856,62.3,"high-wage",0.965
+1030,"web developers","Destination",153.896,41.803,0.272,109.924,0.714,39.21,"upper-wage",0.88
+1050,"computer support specialists","Gateway",652.964,318.74,0.488,327.202,0.501,33.05,"middle-wage",0.944
+1060,"database administrators","Destination",164.834,34.246,0.208,129.008,0.783,50.37,"upper-wage",0.969
+1105,"network and computer systems administrators","Destination",222.405,102.845,0.462,115.689,0.52,39.44,"upper-wage",0.983
+1106,"computer network architects","Destination",120.139,46.615,0.388,72.597,0.604,48.94,"upper-wage",0.974
+1107,"computer occupations, all other","Gateway",930.981,386.286,0.415,531.431,0.571,38.6,"upper-wage",0.945
+1200,"actuaries","Unclassified",39.104,0.574,0.015,38.53,0.985,69.13,"high-wage",0.976
+1220,"operations research analysts","Destination",204.733,51.264,0.25,152.055,0.743,44.86,"upper-wage",0.965
+1240,"miscellaneous mathematical science occupations, including mathematicians and statisticians","Destination",427.313,58.213,0.136,366.578,0.858,47.25,"upper-wage",0.96
+1300,"architects, except naval","Unclassified",311.087,28.063,0.09,280.058,0.9,46.32,"upper-wage",0.937
+1310,"surveyors, cartographers, and photogrammetrists","Destination",35.731,6.158,0.172,29.313,0.82,36.1,"upper-wage",0.941
+1320,"aerospace engineers","Unclassified",178.364,16.555,0.093,160.628,0.901,57.83,"high-wage",0.98
+1340,"biomedical and agricultural engineers","Unclassified",23.779,4.908,0.206,18.827,0.792,48.11,"upper-wage",0.948
+1350,"chemical engineers","Unclassified",82.157,8.173,0.099,73.177,0.891,52.85,"upper-wage",0.956
+1360,"civil engineers","Destination",516.913,56.346,0.109,456.917,0.884,47.9,"upper-wage",0.944
+1400,"computer hardware engineers","Destination",56.995,9.819,0.172,46.533,0.816,57.63,"high-wage",0.961
+1410,"electrical and electronics engineers","Destination",286.433,45.859,0.16,238.743,0.834,53.12,"upper-wage",0.957
+1420,"environmental engineers","Unclassified",37.981,3.152,0.083,34.723,0.914,48.34,"upper-wage",0.947
+1430,"industrial engineers, including health and safety","Unclassified",303.76,69.296,0.228,231.431,0.762,44.75,"upper-wage",0.971
+1440,"marine engineers and naval architects","Unclassified",15.977,2.819,0.176,12.558,0.786,43.3,"upper-wage",0.926
+1450,"materials engineers","Unclassified",55.255,10.447,0.189,44.075,0.798,44.88,"upper-wage",0.977
+1460,"mechanical engineers","Destination",353.002,58.786,0.167,291.752,0.826,47.95,"upper-wage",0.969
+1520,"petroleum, mining and geological engineers, including mining safety engineers","Unclassified",29.316,5.633,0.192,22.955,0.783,61.5,"high-wage",0.91
+1530,"miscellaneous engineers, including nuclear engineers","Destination",696.153,110.032,0.158,582.706,0.837,51.5,"upper-wage",0.957
+1540,"drafters","Destination",133.746,90.192,0.674,42.382,0.317,31.37,"middle-wage",0.939
+1550,"engineering technicians, except drafters","Gateway",549.14,397.396,0.724,131.145,0.239,30.86,"middle-wage",0.959
+1560,"surveying and mapping technicians","Destination",66.465,56.847,0.855,6.955,0.105,27.88,"middle-wage",0.944
+1600,"agricultural and food scientists","Unclassified",29.04,0,0,29.04,1,32.79,"middle-wage",0.915
+1610,"biological scientists","Unclassified",106.827,0,0,106.827,1,38.25,"upper-wage",0.944
+1640,"conservation scientists and foresters","Unclassified",30.433,0,0,30.433,1,32.35,"middle-wage",0.948
+1650,"medical scientists, and life scientists, all other","Unclassified",173.751,4.494,0.026,166.328,0.957,38.59,"upper-wage",0.947
+1700,"astronomers and physicists","Unclassified",21.039,0,0,21.039,1,60.54,"high-wage",0.889
+1710,"atmospheric and space scientists","Unclassified",11.713,1.431,0.122,10.282,0.878,45.65,"upper-wage",0.977
+1720,"chemists and materials scientists","Unclassified",89.753,5.396,0.06,83.771,0.933,39.09,"upper-wage",0.962
+1740,"environmental scientists and geoscientists","Unclassified",104.824,0,0,104.824,1,40.8,"upper-wage",0.933
+1760,"physical scientists, all other","Unclassified",418.404,0,0,418.404,1,44.43,"upper-wage",0.933
+1800,"economists","Unclassified",34.428,0,0,34.428,1,67.68,"high-wage",0.954
+1820,"psychologists","Unclassified",276.584,0,0,276.584,1,43.15,"upper-wage",0.782
+1840,"urban and regional planners","Unclassified",42.246,0,0,42.246,1,43.4,"upper-wage",0.959
+1860,"miscellaneous social scientists, including survey researchers and sociologists","Destination",61.798,7.091,0.115,54.707,0.885,36.17,"upper-wage",0.881
+1900,"agricultural and food science technicians","Unclassified",42.263,26.2,0.62,10.655,0.252,23.83,"middle-wage",0.928
+1910,"biological technicians","Unclassified",28.852,14.151,0.49,14.002,0.485,26.92,"middle-wage",0.965
+1920,"chemical technicians","Destination",53.726,34.866,0.649,16.834,0.313,31.18,"middle-wage",0.953
+1930,"geological and petroleum technicians, and nuclear technicians","Unclassified",,,,,,,,
+1965,"miscellaneous life, physical, and social science technicians, including social science research assistants","Gateway",254.383,112.062,0.441,133.859,0.526,28.59,"middle-wage",0.896
+2000,"counselors","Destination",1042.54,156.568,0.15,871.804,0.836,28.19,"middle-wage",0.843
+2010,"social workers","Destination",818.888,129.133,0.158,682.256,0.833,28.61,"middle-wage",0.917
+2015,"probation officers and correctional treatment specialists","Destination",79.85,15.664,0.196,62.604,0.784,30.25,"middle-wage",0.976
+2016,"social and human service assistants","Origin",244.062,113.78,0.466,123.009,0.504,23.12,"middle-wage",0.863
+2025,"miscellaneous community and social service specialists, including health educators and community health workers","Unclassified",134.268,44.7,0.333,86.512,0.644,25.59,"middle-wage",0.857
+2040,"clergy","Unclassified",479.225,102.214,0.213,365.308,0.762,24,"middle-wage",0.837
+2050,"directors, religious activities and education","Unclassified",74.173,25.529,0.344,47.819,0.645,23.18,"middle-wage",0.754
+2060,"religious workers, all other","Origin",85.587,33.077,0.386,49.472,0.578,19.79,"middle-wage",0.615
+2100,"lawyers, and judges, magistrates, and other judicial workers","Unclassified",1300.593,25.809,0.02,1270.771,0.977,63.97,"high-wage",0.915
+2105,"judicial law clerks","Unclassified",24.869,6.524,0.262,18.345,0.738,28.79,"middle-wage",0.917
+2145,"paralegals and legal assistants","Destination",455.655,221.437,0.486,226.846,0.498,28.89,"middle-wage",0.903
+2160,"miscellaneous legal support workers","Destination",170.748,98.649,0.578,69.735,0.408,28.6,"middle-wage",0.884
+2200,"postsecondary teachers","Unclassified",1325.947,76.493,0.058,1237.993,0.934,37.32,"upper-wage",0.816
+2300,"preschool and kindergarten teachers","Origin",747.069,336.298,0.45,395.564,0.529,18.32,"middle-wage",0.827
+2310,"elementary and middle school teachers","Unclassified",3147.523,173.617,0.055,2973.906,0.945,28.61,"middle-wage",0.89
+2320,"secondary school teachers","Unclassified",1244.239,47.029,0.038,1197.21,0.962,30.1,"middle-wage",0.914
+2330,"special education teachers","Unclassified",429.817,35.872,0.083,389.941,0.907,29.56,"middle-wage",0.927
+2340,"other teachers and instructors","Gateway",847.3,293.711,0.347,533.601,0.63,24.17,"middle-wage",0.634
+2400,"archivists, curators, and museum technicians","Unclassified",94.674,16.485,0.174,76.977,0.813,28.67,"middle-wage",0.878
+2430,"librarians","Unclassified",201.378,25.972,0.129,173.408,0.861,27.76,"middle-wage",0.839
+2440,"library technicians","Unclassified",31.459,18.251,0.58,12.33,0.392,17.42,"low-wage",0.602
+2540,"teacher assistants","Origin",1392.853,841.687,0.604,483.366,0.347,15.56,"low-wage",0.771
+2550,"other education, training, and library workers","Destination",138.655,19.902,0.144,117.789,0.85,31.34,"middle-wage",0.857
+2600,"artists and related workers","Destination",320.628,121.329,0.378,188.539,0.588,31.08,"middle-wage",0.753
+2630,"designers","Gateway",948.026,321.293,0.339,609.977,0.643,31.38,"middle-wage",0.845
+2700,"actors","Unclassified",61.541,22.683,0.369,37.865,0.615,25.12,"middle-wage",0.578
+2710,"producers and directors","Destination",215.963,50.181,0.232,162.721,0.753,38.27,"upper-wage",0.894
+2720,"athletes, coaches, umpires, and related workers","Origin",281.945,86.817,0.308,189.51,0.672,24.64,"middle-wage",0.72
+2740,"dancers and choreographers","Destination",12.605,6.332,0.502,5.415,0.43,34.55,"middle-wage",0.666
+2750,"musicians, singers, and related workers","Unclassified",215.513,78.446,0.364,131.192,0.609,28.6,"middle-wage",0.547
+2760,"entertainers and performers, sports and related workers, all other","Unclassified",65.44,33.725,0.515,27.617,0.422,24.35,"middle-wage",0.553
+2800,"announcers","Destination",22.749,8.96,0.394,13.067,0.574,28.8,"middle-wage",0.801
+2810,"news analysts, reporters and correspondents","Unclassified",76.255,6.835,0.09,68.815,0.902,33.45,"middle-wage",0.858
+2825,"public relations specialists","Destination",147.793,23.708,0.16,122.986,0.832,38.66,"upper-wage",0.922
+2830,"editors","Destination",113.869,13.33,0.117,99.366,0.873,35.03,"middle-wage",0.79
+2840,"technical writers","Destination",58.17,10.823,0.186,46.798,0.805,39.21,"upper-wage",0.938
+2850,"writers and authors","Destination",253.529,36.802,0.145,214.258,0.845,33.52,"middle-wage",0.755
+2860,"miscellaneous media and communication workers","Destination",123.569,47.667,0.386,73.067,0.591,27.76,"middle-wage",0.73
+2900,"broadcast and sound engineering technicians and radio operators, and media and communication equipment workers, all other","Destination",132.674,72.929,0.55,57.384,0.433,29.89,"middle-wage",0.897
+2910,"photographers","Gateway",190.639,84.696,0.444,101.311,0.531,23.97,"middle-wage",0.693
+2920,"television, video, and motion picture camera operators and editors","Destination",106.807,29.919,0.28,75.334,0.705,33.74,"middle-wage",0.852
+3000,"chiropractors","Unclassified",72.82,2.198,0.03,70.455,0.968,38.7,"upper-wage",0.829
+3010,"dentists","Unclassified",198.769,0,0,198.769,1,82.83,"high-wage",0.857
+3030,"dietitians and nutritionists","Destination",110.111,22.065,0.2,86.071,0.782,31.23,"middle-wage",0.844
+3040,"optometrists","Unclassified",51.975,0,0,51.975,1,64.97,"high-wage",0.876
+3050,"pharmacists","Unclassified",381.339,6.142,0.016,375.197,0.984,62.51,"high-wage",0.883
+3060,"physicians and surgeons","Unclassified",1090.234,0,0,1090.234,1,96.05,"high-wage",0.916
+3110,"physician assistants","Unclassified",181.548,9.224,0.051,170.99,0.942,59.6,"high-wage",0.915
+3120,"podiatrists","Unclassified",12.972,0,0,12.972,1,71.93,"high-wage",0.883
+3140,"audiologists","Unclassified",21.945,1.106,0.05,20.839,0.95,45.96,"upper-wage",0.901
+3150,"occupational therapists","Unclassified",164.629,7.89,0.048,154.545,0.939,38.7,"upper-wage",0.826
+3160,"physical therapists","Unclassified",313.757,14.332,0.046,298.334,0.951,41.02,"upper-wage",0.856
+3200,"radiation therapists","Unclassified",14.855,3.974,0.268,10.492,0.706,41.6,"upper-wage",0.876
+3210,"recreational therapists","Unclassified",14.243,3.152,0.221,10.768,0.756,26.35,"middle-wage",0.792
+3220,"respiratory therapists","Unclassified",134.305,88.796,0.661,43.595,0.325,37.24,"upper-wage",0.881
+3230,"speech-language pathologists","Unclassified",220.217,5.818,0.026,213.068,0.968,38.27,"upper-wage",0.843
+3245,"other therapists, including exercise physiologists","Destination",262.067,26.593,0.101,232.685,0.888,29.88,"middle-wage",0.774
+3250,"veterinarians","Unclassified",113.143,0,0,113.143,1,58.59,"high-wage",0.889
+3255,"registered nurses","Destination",3568.403,1064.976,0.298,2482.242,0.696,40.69,"upper-wage",0.868
+3256,"nurse anesthetists","Unclassified",51.84,1.2,0.023,50.64,0.977,103.57,"high-wage",0.903
+3258,"nurse practitioners and nurse midwives","Unclassified",344.458,3.505,0.01,339.674,0.986,57.21,"high-wage",0.906
+3260,"health diagnosing and treating practitioners, all other","Unclassified",35.508,6.347,0.179,28.637,0.806,26.38,"middle-wage",0.605
+3300,"clinical laboratory technologists and technicians","Destination",299.017,139.102,0.465,154.186,0.516,28.86,"middle-wage",0.91
+3310,"dental hygienists","Destination",212.546,124.409,0.585,87.37,0.411,37.44,"upper-wage",0.728
+3320,"diagnostic related technologists and technicians","Destination",490.331,282.632,0.576,199.271,0.406,36.26,"upper-wage",0.887
+3400,"emergency medical technicians and paramedics","Gateway",220.48,159.723,0.724,57.539,0.261,24.47,"middle-wage",0.913
+3420,"health practitioner support technologists and  technicians","Gateway",775.151,563.223,0.727,187.986,0.243,21.06,"middle-wage",0.876
+3500,"licensed practical and licensed vocational nurses","Gateway",553.706,508.763,0.919,34.111,0.062,25.55,"middle-wage",0.869
+3510,"medical records and health information technicians","Origin",191.44,143.721,0.751,44.691,0.233,22.67,"middle-wage",0.941
+3520,"opticians, dispensing","Origin",72.09,54.161,0.751,15.679,0.217,23.65,"middle-wage",0.831
+3535,"miscellaneous health technologists and technicians","Gateway",133.476,86.272,0.646,42.715,0.32,24.5,"middle-wage",0.915
+3540,"other healthcare practitioners and technical occupations","Destination",229.528,82.336,0.359,142.138,0.619,31.26,"middle-wage",0.904
+3600,"nursing, psychiatric, and home health aides","Origin",1764.208,1302.661,0.738,235.58,0.134,17.52,"low-wage",0.772
+3610,"occupational therapy assistants and aides","Unclassified",40.844,26.957,0.66,13.139,0.322,26.4,"middle-wage",0.813
+3620,"physical therapist assistants and aides","Unclassified",108.305,67.679,0.625,40.075,0.37,26.71,"middle-wage",0.833
+3630,"massage therapists","Origin",197.827,138.556,0.7,52.152,0.264,22.87,"middle-wage",0.553
+3640,"dental assistants","Gateway",281.057,230.52,0.82,42.602,0.152,20.75,"middle-wage",0.844
+3645,"medical assistants","Gateway",567.445,455.481,0.803,101.374,0.179,19.32,"middle-wage",0.901
+3646,"medical transcriptionists","Unclassified",30.979,17.392,0.561,13.523,0.437,17.81,"low-wage",0.788
+3647,"pharmacy aides","Unclassified",27.416,20.144,0.735,6.406,0.234,19.55,"middle-wage",0.8
+3648,"veterinary assistants and laboratory animal caretakers","Origin",61.144,37.777,0.618,21.435,0.351,17.98,"low-wage",0.866
+3649,"phlebotomists","Origin",108.044,94.289,0.873,12.48,0.116,19.27,"middle-wage",0.868
+3655,"healthcare support workers, all other, including medical equipment preparers","Origin",188.399,129.53,0.688,51.112,0.271,22.72,"middle-wage",0.878
+3700,"first-line supervisors of correctional officers","Destination",33.543,23.584,0.703,9.181,0.274,32.5,"middle-wage",0.967
+3710,"first-line supervisors of police and detectives","Destination",90.7,47.899,0.528,41.11,0.453,44.24,"upper-wage",0.986
+3720,"first-line supervisors of fire fighting and prevention workers","Destination",59.378,39.45,0.664,19.445,0.327,38.67,"upper-wage",0.953
+3730,"first-line supervisors of protective service workers, all other","Unclassified",84.726,46.544,0.549,35.615,0.42,30.88,"middle-wage",0.945
+3740,"firefighters","Destination",337.967,242.016,0.716,91.701,0.271,29,"middle-wage",0.954
+3750,"fire inspectors","Unclassified",31.068,18.887,0.608,11.448,0.368,29.93,"middle-wage",0.948
+3800,"bailiffs, correctional officers, and jailers","Destination",330.609,258.821,0.783,65.271,0.197,27.74,"middle-wage",0.951
+3820,"detectives and criminal investigators","Destination",147.58,52.491,0.356,94.321,0.639,41.39,"upper-wage",0.971
+3840,"miscellaneous law enforcement workers","Unclassified",15.792,8.614,0.545,6.787,0.43,23.64,"middle-wage",0.905
+3850,"police officers","Destination",811.534,464.721,0.573,342.178,0.422,35.97,"middle-wage",0.956
+3900,"animal control workers","Unclassified",11.227,7.669,0.683,2.991,0.266,21.55,"middle-wage",0.919
+3910,"private detectives and investigators","Unclassified",120.703,50.258,0.416,68.835,0.57,30.42,"middle-wage",0.939
+3930,"security guards and gaming surveillance officers","Gateway",910.635,697.076,0.765,151.42,0.166,19.29,"middle-wage",0.862
+3940,"crossing guards","Origin",59.563,45.201,0.759,6.373,0.107,17.27,"low-wage",0.432
+3945,"transportation security screeners","Destination",42.086,26.425,0.628,15.532,0.369,27.43,"middle-wage",0.898
+3955,"lifeguards and other recreational, and all other protective service workers","Origin",79.444,50.387,0.634,20.569,0.259,15.74,"low-wage",0.68
+4000,"chefs and head cooks","Gateway",484.622,328.327,0.677,72.636,0.15,19.35,"middle-wage",0.894
+4010,"first-line supervisors of food preparation and serving workers","Gateway",396.151,292.585,0.739,67.214,0.17,18.75,"middle-wage",0.883
+4020,"cooks","Origin",1643.386,1086.675,0.661,127.317,0.077,14.66,"low-wage",0.792
+4030,"food preparation workers","Origin",593.208,389.71,0.657,62.241,0.105,14.47,"low-wage",0.698
+4040,"bartenders","Gateway",384.358,280.845,0.731,79.839,0.208,19.63,"middle-wage",0.729
+4050,"combined food preparation and serving workers, including fast food","Origin",322.381,221.351,0.687,60.42,0.187,14.63,"low-wage",0.638
+4060,"counter attendants, cafeteria, food concession, and coffee shop","Unclassified",,,,,,,,
+4110,"waiters and waitresses","Origin",1009.965,693.65,0.687,184.853,0.183,17.52,"low-wage",0.674
+4120,"food servers, nonrestaurant","Origin",133.8,94.618,0.707,23.594,0.176,16.56,"low-wage",0.725
+4130,"miscellaneous food preparation and serving related workers, including dining room and cafeteria attendants and bartender helpers","Origin",169.752,116.634,0.687,14.905,0.088,14.45,"low-wage",0.615
+4140,"dishwashers","Origin",196.15,121.085,0.617,11.972,0.061,13.94,"low-wage",0.642
+4150,"hosts and hostesses, restaurant, lounge, and coffee shop","Origin",89.352,59.652,0.668,20.299,0.227,13.77,"low-wage",0.543
+4200,"first-line supervisors of housekeeping and janitorial workers","Origin",219.87,153.226,0.697,37.782,0.172,21.74,"middle-wage",0.851
+4210,"first-line supervisors of landscaping, lawn service, and groundskeeping workers","Unclassified",147.253,87.606,0.595,29.697,0.202,24.94,"middle-wage",0.928
+4220,"janitors and building cleaners","Origin",2286.235,1577.998,0.69,183.195,0.08,16.96,"low-wage",0.769
+4230,"maids and housekeeping cleaners","Origin",1270.005,730.504,0.575,99.1,0.078,14.58,"low-wage",0.687
+4240,"pest control workers","Unclassified",104.071,83.11,0.799,11.864,0.114,21.33,"middle-wage",0.924
+4250,"grounds maintenance workers","Origin",1088.072,616.125,0.566,106.028,0.097,17.17,"low-wage",0.832
+4300,"first-line supervisors of gaming workers","Unclassified",,,,,,,,
+4320,"first-line supervisors of personal service workers","Gateway",36.035,27.694,0.769,7.197,0.2,25.59,"middle-wage",0.909
+4340,"animal trainers","Unclassified",52.413,33.118,0.632,16.281,0.311,19.11,"middle-wage",0.812
+4350,"nonfarm animal caretakers","Origin",273.742,179.43,0.655,72.235,0.264,16.85,"low-wage",0.72
+4400,"gaming services workers","Unclassified",94.568,68.074,0.72,18.086,0.191,25.22,"middle-wage",0.841
+4410,"motion picture projectionists","Unclassified",,,,,,,,
+4420,"ushers, lobby attendants, and ticket takers","Origin",30.213,21.081,0.698,7.518,0.249,14.41,"low-wage",0.397
+4430,"miscellaneous entertainment attendants and related workers","Origin",147.264,94.98,0.645,42.634,0.29,16.12,"low-wage",0.599
+4460,"embalmers and funeral attendants","Unclassified",18.01,12.54,0.696,3.761,0.209,18.22,"middle-wage",0.572
+4465,"morticians, undertakers, and funeral directors","Destination",38.486,22.579,0.587,15.265,0.397,27.12,"middle-wage",0.892
+4500,"barbers","Origin",128.239,106.256,0.829,8.421,0.066,14.93,"low-wage",0.846
+4510,"hairdressers, hairstylists, and cosmetologists","Gateway",745.649,636.462,0.854,57.075,0.077,19.07,"middle-wage",0.696
+4520,"miscellaneous personal appearance workers","Origin",413.674,278.2,0.673,53.205,0.129,15.3,"low-wage",0.759
+4530,"baggage porters, bellhops, and concierges","Origin",81.23,57.305,0.705,14.346,0.177,19.59,"middle-wage",0.854
+4540,"tour and travel guides","Origin",46.986,22.149,0.471,23.012,0.49,19.12,"middle-wage",0.641
+4600,"childcare workers","Origin",674.346,443.088,0.657,150.597,0.223,15.02,"low-wage",0.677
+4610,"personal care aides","Origin",1531.113,1052.501,0.687,245.093,0.16,15.7,"low-wage",0.672
+4620,"recreation and fitness workers","Origin",371.908,170.381,0.458,193.256,0.52,19.33,"middle-wage",0.57
+4640,"residential advisors","Unclassified",38.292,22.954,0.599,12.436,0.325,17.27,"low-wage",0.849
+4650,"personal care and service workers, all other","Gateway",111.815,71.179,0.637,32.724,0.293,18.98,"middle-wage",0.623
+4700,"first-line supervisors of retail sales workers","Gateway",2687.513,1765.696,0.657,759.258,0.283,23.86,"middle-wage",0.921
+4710,"first-line supervisors of non-retail sales workers","Gateway",1025.865,516.584,0.504,455.535,0.444,34.8,"middle-wage",0.946
+4720,"cashiers","Origin",1652.249,1177.99,0.713,223.324,0.135,14.34,"low-wage",0.63
+4740,"counter and rental clerks","Origin",54.185,37.71,0.696,12.637,0.233,19.82,"middle-wage",0.81
+4750,"parts salespersons","Origin",108.723,87.491,0.805,9.942,0.091,20.74,"middle-wage",0.921
+4760,"retail salespersons","Gateway",2357.436,1515.354,0.643,681.541,0.289,19.16,"middle-wage",0.748
+4800,"advertising sales agents","Destination",95.828,29.516,0.308,65.573,0.684,36.14,"upper-wage",0.916
+4810,"insurance sales agents","Gateway",611.855,317.57,0.519,281.908,0.461,28.61,"middle-wage",0.9
+4820,"securities, commodities, and financial services sales agents","Destination",203.657,48.671,0.239,150.804,0.74,48.13,"upper-wage",0.917
+4830,"travel agents","Origin",75.2,41.725,0.555,32.38,0.431,23.73,"middle-wage",0.764
+4840,"sales representatives, services, all other","Destination",735.173,309.577,0.421,409.338,0.557,38.63,"upper-wage",0.935
+4850,"sales representatives, wholesale and manufacturing","Destination",1139.849,539.79,0.474,564.746,0.495,36.3,"upper-wage",0.937
+4900,"models, demonstrators, and product promoters","Origin",35.278,21.71,0.615,9.277,0.263,17.07,"low-wage",0.418
+4920,"real estate brokers and sales agents","Gateway",949.579,426.831,0.449,508.506,0.536,32.14,"middle-wage",0.8
+4930,"sales engineers","Destination",61.118,16.088,0.263,44.563,0.729,57.49,"high-wage",0.965
+4940,"telemarketers","Origin",14.926,11.292,0.757,3.143,0.211,16.42,"low-wage",0.832
+4950,"door-to-door sales workers, news and street vendors, and related workers","Origin",59.692,38.751,0.649,15.382,0.258,19.38,"middle-wage",0.738
+4965,"sales and related workers, all other","Gateway",406.712,217.577,0.535,168.182,0.414,24.25,"middle-wage",0.823
+5000,"first-line supervisors of office and administrative support workers","Gateway",1151.235,692.861,0.602,425.153,0.369,26.77,"middle-wage",0.922
+5010,"switchboard operators, including answering service","Unclassified",19.762,14.453,0.731,4.373,0.221,19.35,"middle-wage",0.794
+5020,"telephone operators","Origin",19.862,14.022,0.706,5.038,0.254,17.01,"low-wage",0.75
+5030,"communications equipment operators, all other","Unclassified",,,,,,,,
+5100,"bill and account collectors","Gateway",116.459,88.278,0.758,22.843,0.196,21.12,"middle-wage",0.914
+5110,"billing and posting clerks","Gateway",446.093,336.162,0.754,96.049,0.215,21.1,"middle-wage",0.907
+5120,"bookkeeping, accounting, and auditing clerks","Gateway",1231.577,889.631,0.722,290.7,0.236,23.89,"middle-wage",0.808
+5130,"gaming cage workers","Unclassified",,,,,,,,
+5140,"payroll and timekeeping clerks","Unclassified",150.55,96.787,0.643,50.166,0.333,26.83,"middle-wage",0.898
+5150,"procurement clerks","Destination",39.532,19.668,0.498,18.087,0.458,32.62,"middle-wage",0.966
+5160,"tellers","Origin",161.469,125.386,0.777,31.598,0.196,18.33,"middle-wage",0.854
+5165,"financial clerks, all other","Destination",163.24,68.789,0.421,92.271,0.565,33.71,"middle-wage",0.932
+5200,"brokerage clerks","Unclassified",,,,,,,,
+5220,"court, municipal, and license clerks","Unclassified",83.235,55.81,0.671,25.968,0.312,22.23,"middle-wage",0.925
+5230,"credit authorizers, checkers, and clerks","Unclassified",35,25.074,0.716,9.688,0.277,24.83,"middle-wage",0.965
+5240,"customer service representatives","Gateway",2496.638,1658.311,0.664,727.571,0.291,20.31,"middle-wage",0.856
+5250,"eligibility interviewers, government programs","Unclassified",86.867,48.084,0.554,36.943,0.425,24.48,"middle-wage",0.96
+5260,"file clerks","Origin",119.035,79.75,0.67,35.075,0.295,20.76,"middle-wage",0.869
+5300,"hotel, motel, and resort desk clerks","Origin",91.789,64.18,0.699,22.395,0.244,15.18,"low-wage",0.841
+5310,"interviewers, except eligibility and loan","Origin",178.884,121.644,0.68,50.936,0.285,19.41,"middle-wage",0.814
+5320,"library assistants, clerical","Origin",78.769,40.246,0.511,36.998,0.47,16.32,"low-wage",0.552
+5330,"loan interviewers and clerks","Gateway",104.158,71.321,0.685,30.576,0.294,25.19,"middle-wage",0.943
+5340,"new accounts clerks","Unclassified",7.381,4.566,0.619,2.604,0.353,23.84,"middle-wage",0.958
+5350,"correspondence clerks and order clerks","Origin",64.363,40.793,0.634,16.52,0.257,21.69,"middle-wage",0.893
+5360,"human resources assistants, except payroll and timekeeping","Destination",115.809,50.433,0.435,63.893,0.552,28.94,"middle-wage",0.901
+5400,"receptionists and information clerks","Origin",1018.751,763.891,0.75,216.357,0.212,17.98,"low-wage",0.809
+5410,"reservation and transportation ticket agents and travel clerks","Origin",125.938,83.664,0.664,38.878,0.309,22.48,"middle-wage",0.867
+5420,"information and record clerks, all other","Origin",106.402,59.47,0.559,44.875,0.422,21.64,"middle-wage",0.874
+5500,"cargo and freight agents","Unclassified",19.735,14.589,0.739,4.302,0.218,21.66,"middle-wage",0.884
+5510,"couriers and messengers","Origin",509.52,369.729,0.726,93.884,0.184,17.63,"low-wage",0.733
+5520,"dispatchers","Gateway",269.238,206.23,0.766,53.054,0.197,23.2,"middle-wage",0.932
+5530,"meter readers, utilities","Unclassified",15.366,12.467,0.811,0.993,0.065,23.68,"middle-wage",0.95
+5540,"postal service clerks","Destination",123.286,97.59,0.792,20.632,0.167,28.04,"middle-wage",0.93
+5550,"postal service mail carriers","Destination",330.096,262.239,0.794,57.339,0.174,27.65,"middle-wage",0.949
+5560,"postal service mail sorters, processors, and processing machine operators","Unclassified",49.561,38.066,0.768,10.482,0.211,23.88,"middle-wage",0.896
+5600,"production, planning, and expediting clerks","Destination",242.211,127.459,0.526,105.592,0.436,30.99,"middle-wage",0.941
+5610,"shipping, receiving, and traffic clerks","Gateway",490.778,378.956,0.772,56.127,0.114,19.25,"middle-wage",0.917
+5620,"stock clerks and order fillers","Origin",1329.236,979.824,0.737,179.412,0.135,16.7,"low-wage",0.785
+5630,"weighers, measurers, checkers, and samplers, recordkeeping","Unclassified",83.609,57.06,0.682,18.119,0.217,21.84,"middle-wage",0.934
+5700,"secretaries and administrative assistants","Gateway",2367.737,1582.98,0.669,719.884,0.304,22.18,"middle-wage",0.84
+5800,"computer operators","Unclassified",,,,,,,,
+5810,"data entry keyers","Origin",262.244,185.533,0.707,67.3,0.257,19.83,"middle-wage",0.842
+5820,"word processors and typists","Unclassified",25.577,17.872,0.699,7.078,0.277,19.42,"middle-wage",0.722
+5840,"insurance claims and policy processing clerks","Gateway",215.959,149.521,0.692,61.663,0.286,21.6,"middle-wage",0.942
+5850,"mail clerks and mail machine operators, except postal service","Origin",57.74,38.946,0.675,12.587,0.218,18.73,"middle-wage",0.868
+5860,"office clerks, general","Gateway",1149.594,822.485,0.715,280.476,0.244,20.06,"middle-wage",0.811
+5900,"office machine operators, except computer","Origin",27.27,20.353,0.746,3.714,0.136,16.92,"low-wage",0.807
+5910,"proofreaders and copy markers","Unclassified",14.638,4.439,0.303,10.118,0.691,21.53,"middle-wage",0.752
+5920,"statistical assistants","Unclassified",48.635,21.828,0.449,25.112,0.516,33.17,"middle-wage",0.956
+5940,"miscellaneous office and administrative support workers, including desktop publishers","Gateway",982.011,512.343,0.522,449.832,0.458,24.23,"middle-wage",0.904
+6005,"first-line supervisors of farming, fishing, and forestry workers","Unclassified",42.848,24.701,0.576,6.787,0.158,24.87,"middle-wage",0.97
+6010,"agricultural inspectors","Destination",11.505,7.11,0.618,4.051,0.352,27.73,"middle-wage",0.934
+6040,"graders and sorters, agricultural products","Origin",51.038,21.575,0.423,3.785,0.074,13.76,"low-wage",0.851
+6050,"miscellaneous agricultural workers, including animal breeders","Origin",597.805,261.444,0.437,54.686,0.091,15.08,"low-wage",0.885
+6100,"fishing and hunting workers","Unclassified",29.809,19.607,0.658,3.588,0.12,24.02,"middle-wage",0.815
+6120,"forest and conservation workers","Unclassified",13.485,7.637,0.566,3.369,0.25,19.15,"middle-wage",0.848
+6130,"logging workers","Unclassified",44.517,32.331,0.726,2.337,0.052,21.6,"middle-wage",0.865
+6200,"first-line supervisors of construction trades and extraction workers","Gateway",625.174,447.772,0.716,64.039,0.102,31.16,"middle-wage",0.953
+6210,"boilermakers","Destination",13.999,12.223,0.873,0.47,0.034,31.86,"middle-wage",0.952
+6220,"brickmasons, blockmasons, stonemasons, and reinforcing iron and rebar workers","Unclassified",122.03,74.263,0.609,5.214,0.043,23.82,"middle-wage",0.928
+6230,"carpenters","Gateway",1106.297,725.327,0.656,93.504,0.085,23.7,"middle-wage",0.909
+6240,"carpet, floor, and tile installers and finishers","Unclassified",114.663,68.392,0.596,5.944,0.052,21.98,"middle-wage",0.894
+6250,"cement masons, concrete finishers, and terrazzo workers","Unclassified",49.136,30.348,0.618,2.102,0.043,24.1,"middle-wage",0.94
+6260,"construction laborers","Gateway",1825.199,1065.404,0.584,134.939,0.074,21.16,"middle-wage",0.879
+6300,"paving, surfacing, and tamping equipment operators","Unclassified",,,,,,,,
+6320,"construction equipment operators except paving, surfacing, and tamping equipment operators","Gateway",375.833,280.936,0.748,18.952,0.05,26.12,"middle-wage",0.962
+6330,"drywall installers, ceiling tile installers, and tapers","Origin",122.021,64.548,0.529,3.281,0.027,19.33,"middle-wage",0.919
+6355,"electricians","Gateway",902.678,742.099,0.822,87.271,0.097,29.6,"middle-wage",0.952
+6360,"glaziers","Unclassified",37.492,30.143,0.804,1.928,0.051,23.14,"middle-wage",0.939
+6400,"insulation workers","Unclassified",44.51,29.745,0.668,1.581,0.036,23.98,"middle-wage",0.988
+6420,"painters and paperhangers","Gateway",517.883,299.694,0.579,42.59,0.082,19.47,"middle-wage",0.877
+6440,"pipelayers, plumbers, pipefitters, and steamfitters","Gateway",605.209,470.354,0.777,39.788,0.066,28.08,"middle-wage",0.944
+6460,"plasterers and stucco masons","Unclassified",20.764,10.373,0.5,0.478,0.023,24.11,"middle-wage",0.91
+6515,"roofers","Origin",173.104,90.688,0.524,7.663,0.044,19.96,"middle-wage",0.922
+6520,"sheet metal workers","Gateway",126.209,100.846,0.799,9.471,0.075,25.11,"middle-wage",0.952
+6530,"structural iron and steel workers","Destination",55.828,44.561,0.798,3.878,0.069,28.88,"middle-wage",0.957
+6600,"helpers, construction trades","Origin",25.602,14.511,0.567,2.469,0.096,17.19,"low-wage",0.822
+6660,"construction and building inspectors","Destination",111.411,78.009,0.7,30.079,0.27,31.15,"middle-wage",0.921
+6700,"elevator installers and repairers","Destination",28.664,24.43,0.852,3.005,0.105,48.13,"upper-wage",0.983
+6710,"fence erectors","Origin",31.931,19.841,0.621,1.663,0.052,20.96,"middle-wage",0.971
+6720,"hazardous materials removal workers","Unclassified",30.471,23.891,0.784,4.139,0.136,24.09,"middle-wage",0.943
+6730,"highway maintenance workers","Origin",69.375,61.19,0.882,3.088,0.045,23.95,"middle-wage",0.936
+6740,"rail-track laying and maintenance equipment operators","Destination",8.361,7.66,0.916,0.598,0.072,38.55,"upper-wage",1
+6765,"miscellaneous construction workers, including solar photovoltaic installers, septic tank servicers and sewer pipe cleaners","Origin",51.479,32.986,0.641,4.037,0.078,21.78,"middle-wage",0.914
+6800,"derrick, rotary drill, and service unit operators, and roustabouts, oil, gas, and mining","Unclassified",27.019,16.849,0.624,4.472,0.166,25.59,"middle-wage",0.914
+6820,"earth drillers, except oil and gas","Unclassified",28.444,21.987,0.773,2.035,0.072,25.63,"middle-wage",0.967
+6830,"explosives workers, ordnance handling experts, and blasters","Unclassified",12.917,10.018,0.776,2.281,0.177,26.58,"middle-wage",0.905
+6840,"mining machine operators","Destination",50.915,41.275,0.811,3.282,0.064,31.39,"middle-wage",0.962
+6940,"miscellaneous extraction workers, including roof bolters and helpers","Origin",46.275,33.561,0.725,3.984,0.086,23.64,"middle-wage",0.922
+7000,"first-line supervisors of mechanics, installers, and repairers","Destination",258.591,204.262,0.79,38.64,0.149,32.1,"middle-wage",0.974
+7010,"computer, automated teller, and office machine repairers","Origin",106.898,76.853,0.719,25.811,0.241,24.25,"middle-wage",0.929
+7020,"radio and telecommunications equipment installers and repairers","Destination",134.723,107.665,0.799,21.917,0.163,29.41,"middle-wage",0.952
+7030,"avionics technicians","Unclassified",23.335,19.696,0.844,3.029,0.13,28.75,"middle-wage",0.956
+7040,"electric motor, power tool, and related repairers","Destination",21.403,19.381,0.906,1.206,0.056,28.37,"middle-wage",0.953
+7100,"electrical and electronics repairers, transportation equipment, and industrial and utility","Destination",26.815,22.304,0.832,3.144,0.117,28.26,"middle-wage",0.972
+7110,"electronic equipment installers and repairers, motor vehicles","Unclassified",,,,,,,,
+7120,"electronic home entertainment equipment installers and repairers","Unclassified",36.282,28.968,0.798,6.003,0.165,23.85,"middle-wage",0.94
+7130,"security and fire alarm systems installers","Destination",56.403,44.814,0.795,7.588,0.135,27.21,"middle-wage",0.93
+7140,"aircraft mechanics and service technicians","Destination",195.451,166.125,0.85,24.327,0.124,33.45,"middle-wage",0.956
+7150,"automotive body and related repairers","Origin",124.125,94.931,0.765,5.716,0.046,25.03,"middle-wage",0.936
+7160,"automotive glass installers and repairers","Unclassified",15.392,12.098,0.786,0.565,0.037,25.55,"middle-wage",0.908
+7200,"automotive service technicians and mechanics","Gateway",773.674,604.812,0.782,46.809,0.061,23.89,"middle-wage",0.932
+7210,"bus and truck mechanics and diesel engine specialists","Destination",264.298,221.759,0.839,11.283,0.043,28.12,"middle-wage",0.962
+7220,"heavy vehicle and mobile equipment service technicians and mechanics","Destination",128.429,108.119,0.842,6.4,0.05,28.99,"middle-wage",0.953
+7240,"small engine mechanics","Unclassified",37.592,31.358,0.834,2.218,0.059,21.46,"middle-wage",0.858
+7260,"miscellaneous vehicle and mobile equipment mechanics, installers, and repairers","Origin",85.988,57.711,0.671,9.43,0.11,19.29,"middle-wage",0.886
+7300,"control and valve installers and repairers","Destination",27.356,21.697,0.793,2.236,0.082,27.84,"middle-wage",0.976
+7315,"heating, air conditioning, and refrigeration mechanics and installers","Gateway",447.361,365.865,0.818,31.419,0.07,26.21,"middle-wage",0.95
+7320,"home appliance repairers","Unclassified",38.754,28.449,0.734,6.754,0.174,23.71,"middle-wage",0.885
+7330,"industrial and refractory machinery mechanics","Gateway",327.525,261.139,0.797,29.933,0.091,28.01,"middle-wage",0.967
+7340,"maintenance and repair workers, general","Gateway",767.943,602.702,0.785,68.673,0.089,25.4,"middle-wage",0.937
+7350,"maintenance workers, machinery","Unclassified",37.092,33.691,0.908,2.138,0.058,26.21,"middle-wage",0.958
+7360,"millwrights","Destination",49.234,43.747,0.889,2.937,0.06,33.64,"middle-wage",0.974
+7410,"electrical power-line installers and repairers","Destination",125.341,110.973,0.885,8.58,0.068,43.05,"upper-wage",0.972
+7420,"telecommunications line installers and repairers","Destination",100.246,81.66,0.815,12.901,0.129,29.79,"middle-wage",0.961
+7430,"precision instrument and equipment repairers","Destination",60.201,39.223,0.652,18.131,0.301,28.13,"middle-wage",0.918
+7510,"coin, vending, and amusement machine servicers and repairers","Origin",30.705,21.473,0.699,4.792,0.156,21.37,"middle-wage",0.844
+7540,"locksmiths and safe repairers","Unclassified",27.984,22.331,0.798,3.588,0.128,23.98,"middle-wage",0.868
+7560,"riggers","Unclassified",14.063,11.157,0.793,0.795,0.057,24.42,"middle-wage",0.937
+7610,"helpers--installation, maintenance, and repair workers","Unclassified",12.356,7.405,0.599,0.698,0.056,19.39,"middle-wage",0.903
+7630,"miscellaneous installation, maintenance, and repair workers, including wind turbine service technicians","Origin",195.19,146.822,0.752,23.604,0.121,23.99,"middle-wage",0.897
+7700,"first-line supervisors of production and operating workers","Gateway",771.613,565.353,0.733,141.003,0.183,28.88,"middle-wage",0.971
+7710,"aircraft structure, surfaces, rigging, and systems assemblers","Unclassified",,,,,,,,
+7720,"electrical, electronics, and electromechanical assemblers","Unclassified",108.624,81.632,0.752,8.933,0.082,19.81,"middle-wage",0.934
+7730,"engine and other machine assemblers","Unclassified",8.335,6.663,0.799,1.074,0.129,26.24,"middle-wage",0.886
+7740,"structural metal fabricators and fitters","Unclassified",26.347,21.141,0.802,1.989,0.075,26,"middle-wage",0.968
+7750,"miscellaneous assemblers and fabricators","Gateway",835.252,639.572,0.766,70.564,0.084,19.8,"middle-wage",0.929
+7800,"bakers","Origin",195.617,129.835,0.664,33.484,0.171,16.52,"low-wage",0.76
+7810,"butchers and other meat, poultry, and fish processing workers","Gateway",215.877,140.045,0.649,10.967,0.051,19.06,"middle-wage",0.916
+7830,"food and tobacco roasting, baking, and drying machine operators and tenders","Unclassified",8.951,5.297,0.592,2.597,0.29,19,"middle-wage",0.93
+7840,"food batchmakers","Origin",75.294,53.292,0.708,8.912,0.118,16.83,"low-wage",0.847
+7850,"food cooking machine operators and tenders","Unclassified",6.319,3.619,0.573,0.999,0.158,17.04,"low-wage",0.779
+7855,"food processing workers, all other","Gateway",143.779,102.01,0.709,10.859,0.076,20.14,"middle-wage",0.946
+7900,"computer control programmers and operators","Unclassified",73.161,60.305,0.824,6.712,0.092,24.32,"middle-wage",0.961
+7920,"extruding and drawing machine setters, operators, and tenders, metal and plastic","Unclassified",27.239,20.504,0.753,1.478,0.054,23,"middle-wage",0.971
+7930,"forging machine setters, operators, and tenders, metal and plastic","Unclassified",,,,,,,,
+7940,"rolling machine setters, operators, and tenders, metal and plastic","Unclassified",,,,,,,,
+7950,"machine tool cutting setters, operators, and tenders, metal and plastic","Gateway",97.916,73.984,0.756,5.097,0.052,21.2,"middle-wage",0.928
+8030,"machinists","Origin",332.04,283.044,0.852,18.504,0.056,26.54,"middle-wage",0.96
+8040,"metal furnace operators, tenders, pourers, and casters","Unclassified",18.812,16.719,0.889,0.983,0.052,22.36,"middle-wage",0.985
+8100,"model makers, patternmakers, and molding machine setters, metal and plastic","Unclassified",40.305,30.519,0.757,2.132,0.053,21.6,"middle-wage",0.924
+8130,"tool and die makers","Destination",45.64,42.654,0.935,1.228,0.027,30.63,"middle-wage",0.944
+8140,"welding, soldering, and brazing workers","Gateway",500.926,394.459,0.787,18.299,0.037,23.94,"middle-wage",0.96
+8220,"miscellaneous metal workers and plastic workers, including multiple machine tool setters","Gateway",333.611,264.545,0.793,18.534,0.056,21.43,"middle-wage",0.97
+8250,"prepress technicians and workers","Unclassified",17.642,12.104,0.686,4.691,0.266,23.6,"middle-wage",0.92
+8255,"printing press operators","Gateway",117.088,91.052,0.778,16.69,0.143,20.76,"middle-wage",0.89
+8256,"print binding and finishing workers","Unclassified",10.451,7.603,0.727,1.788,0.171,19.47,"middle-wage",0.927
+8300,"laundry and dry-cleaning workers","Origin",118.987,64.309,0.54,10.519,0.088,14.46,"low-wage",0.773
+8310,"pressers, textile, garment, and related materials","Unclassified",27.498,17.865,0.65,0.369,0.013,16.95,"low-wage",0.736
+8320,"sewing machine operators","Origin",114.437,61.495,0.537,11.658,0.102,16.2,"low-wage",0.822
+8330,"shoe and leather workers","Unclassified",11.387,6.639,0.583,1.487,0.131,15.1,"low-wage",0.919
+8350,"tailors, dressmakers, and sewers","Origin",60.079,30.753,0.512,15.477,0.258,17.46,"low-wage",0.698
+8400,"textile bleaching and dyeing, and cutting machine setters, operators, and tenders","Unclassified",,,,,,,,
+8410,"textile knitting and weaving machine setters, operators, and tenders","Unclassified",,,,,,,,
+8420,"textile winding, twisting, and drawing out machine setters, operators, and tenders","Unclassified",11.902,6.269,0.527,1.31,0.11,17.38,"low-wage",0.936
+8450,"upholsterers","Unclassified",24.162,15.368,0.636,2.314,0.096,21.48,"middle-wage",0.895
+8460,"miscellaneous textile, apparel, and furnishings workers except upholsterers","Unclassified",13.585,7.776,0.572,2.657,0.196,18.99,"middle-wage",0.886
+8500,"cabinetmakers and bench carpenters","Unclassified",42.02,29.231,0.696,4.65,0.111,20.07,"middle-wage",0.923
+8510,"furniture finishers","Unclassified",9.741,6.011,0.617,2.163,0.222,21.54,"middle-wage",0.887
+8530,"sawing machine setters, operators, and tenders, wood","Origin",20.404,12.556,0.615,1.72,0.084,17.6,"low-wage",0.909
+8540,"woodworking machine setters, operators, and tenders, except sawing","Unclassified",15.565,9.581,0.616,0.325,0.021,18.17,"middle-wage",0.912
+8550,"miscellaneous woodworkers, including model makers and patternmakers","Unclassified",22.556,14.204,0.63,4.186,0.186,19.63,"middle-wage",0.873
+8600,"power plant operators, distributors, and dispatchers","Destination",45.95,34.966,0.761,10.666,0.232,45.62,"upper-wage",0.983
+8610,"stationary engineers and boiler operators","Destination",97.581,73.384,0.752,20.233,0.207,34.55,"middle-wage",0.977
+8620,"water and wastewater treatment plant and system operators","Destination",109.54,89.607,0.818,15.208,0.139,28.26,"middle-wage",0.956
+8630,"miscellaneous plant and system operators","Destination",43.988,36.109,0.821,6.077,0.138,35.91,"middle-wage",0.978
+8640,"chemical processing machine setters, operators, and tenders","Destination",67.146,39.614,0.59,22.006,0.328,27.9,"middle-wage",0.955
+8650,"crushing, grinding, polishing, mixing, and blending workers","Unclassified",72.56,53.193,0.733,8.257,0.114,21.8,"middle-wage",0.929
+8710,"cutting workers","Origin",56.648,41.861,0.739,2.926,0.052,18.05,"middle-wage",0.88
+8720,"extruding, forming, pressing, and compacting machine setters, operators, and tenders","Unclassified",21.002,15.378,0.732,1.407,0.067,19.88,"middle-wage",0.976
+8730,"furnace, kiln, oven, drier, and kettle operators and tenders","Unclassified",11.173,9.406,0.842,1.001,0.09,23.65,"middle-wage",0.864
+8740,"inspectors, testers, sorters, samplers, and weighers","Gateway",786.401,572.608,0.728,147.051,0.187,23.38,"middle-wage",0.929
+8750,"jewelers and precious stone and metal workers","Unclassified",39.095,20.289,0.519,14.733,0.377,23.17,"middle-wage",0.765
+8760,"medical, dental, and ophthalmic laboratory technicians","Unclassified",77.722,57.323,0.738,15.925,0.205,22.72,"middle-wage",0.891
+8800,"packaging and filling machine operators and tenders","Origin",212.173,131.189,0.618,14.57,0.069,17.28,"low-wage",0.914
+8810,"painting workers","Gateway",130.666,97.564,0.747,7.134,0.055,23.13,"middle-wage",0.918
+8830,"photographic process workers and processing machine operators","Destination",32.396,8.478,0.262,22.802,0.704,38.53,"upper-wage",0.93
+8850,"adhesive bonding machine operators and tenders","Unclassified",10.015,7.398,0.739,0.63,0.063,18.91,"middle-wage",0.963
+8910,"etchers and engravers","Unclassified",8.559,5.352,0.625,1.842,0.215,18.38,"middle-wage",0.929
+8920,"molders, shapers, and casters, except metal and plastic","Unclassified",28.247,19.368,0.686,4.158,0.147,19.29,"middle-wage",0.869
+8930,"paper goods machine setters, operators, and tenders","Unclassified",16.457,12.047,0.732,1.173,0.071,22.07,"middle-wage",0.926
+8940,"tire builders","Unclassified",9.554,7.326,0.767,1.166,0.122,25.32,"middle-wage",0.949
+8950,"helpers--production workers","Origin",57.573,35.713,0.62,7.598,0.132,16.89,"low-wage",0.755
+8965,"miscellaneous production workers, including semiconductor processors","Gateway",1335.551,963.962,0.722,138.16,0.103,20.2,"middle-wage",0.92
+9000,"supervisors of transportation and material moving workers","Gateway",285.133,211.425,0.741,51.271,0.18,25.5,"middle-wage",0.936
+9030,"aircraft pilots and flight engineers","Destination",229.816,52.666,0.229,175.643,0.764,62.61,"high-wage",0.799
+9040,"air traffic controllers and airfield operations specialists","Destination",41.091,23.688,0.576,17.162,0.418,44.33,"upper-wage",0.971
+9050,"flight attendants","Destination",136.323,74.953,0.55,58.794,0.431,32.06,"middle-wage",0.672
+9110,"ambulance drivers and attendants, except emergency medical technicians","Unclassified",7.618,5.835,0.766,1.417,0.186,16.24,"low-wage",0.838
+9120,"bus drivers","Gateway",521.763,419.54,0.804,61.014,0.117,20.3,"middle-wage",0.74
+9130,"driver/sales workers and truck drivers","Gateway",3791.015,2881.169,0.76,352.676,0.093,22.31,"middle-wage",0.889
+9140,"taxi drivers and chauffeurs","Origin",575.506,369.262,0.642,130.123,0.226,17.3,"low-wage",0.764
+9150,"motor vehicle operators, all other","Origin",111.356,79.34,0.712,17.233,0.155,17.07,"low-wage",0.709
+9200,"locomotive engineers and operators","Destination",40.999,33.553,0.818,6.067,0.148,40.35,"upper-wage",0.942
+9240,"railroad conductors and yardmasters","Unclassified",,,,,,,,
+9260,"subway, streetcar, and other rail transportation workers","Destination",19.099,15.432,0.808,2.773,0.145,35.91,"middle-wage",0.934
+9300,"sailors and marine oilers, and ship engineers","Unclassified",31.457,23.423,0.745,6.813,0.217,26.96,"middle-wage",0.93
+9310,"ship and boat captains and operators","Destination",48.83,29.797,0.61,14.346,0.294,29.08,"middle-wage",0.906
+9350,"parking lot attendants","Origin",45.948,33.295,0.725,5.625,0.122,15.44,"low-wage",0.795
+9360,"automotive and watercraft service attendants","Origin",71.904,53.372,0.742,6.153,0.086,16.98,"low-wage",0.84
+9410,"transportation inspectors","Destination",38.754,28.492,0.735,8.893,0.229,33.81,"middle-wage",0.955
+9415,"transportation attendants, except flight attendants","Origin",27.487,20.912,0.761,4.405,0.16,16.63,"low-wage",0.634
+9420,"miscellaneous transportation workers, including bridge and lock tenders and traffic technicians","Destination",110.618,79.466,0.718,26.659,0.241,29.74,"middle-wage",0.915
+9510,"crane and tower operators","Destination",62.326,53.562,0.859,1.642,0.026,30.96,"middle-wage",0.961
+9520,"dredge, excavating, and loading machine operators","Unclassified",,,,,,,,
+9560,"conveyor operators and tenders, and hoist and winch operators","Unclassified",25.016,19.696,0.787,1.723,0.069,23.61,"middle-wage",0.929
+9600,"industrial truck and tractor operators","Gateway",597.417,448.682,0.751,28.165,0.047,19.4,"middle-wage",0.946
+9610,"cleaners of vehicles and equipment","Origin",285.465,187.214,0.656,22.487,0.079,17.17,"low-wage",0.816
+9620,"laborers and freight, stock, and material movers, hand","Gateway",2051.286,1508.483,0.735,205.411,0.1,18.46,"middle-wage",0.819
+9630,"machine feeders and offbearers","Origin",26.636,18.456,0.693,2.481,0.093,17.18,"low-wage",0.909
+9640,"packers and packagers, hand","Origin",431.851,258.408,0.598,43.487,0.101,16.3,"low-wage",0.851
+9650,"pumping station operators","Destination",22.729,17.075,0.751,2.928,0.129,30.35,"middle-wage",0.95
+9720,"refuse and recyclable material collectors","Unclassified",90.738,65.493,0.722,7.158,0.079,19.24,"middle-wage",0.838
+9750,"miscellaneous material moving workers, including mine shuttle car operators, and tank car, truck, and ship loaders","Origin",64.065,51.617,0.806,4.163,0.065,21.01,"middle-wage",0.912
