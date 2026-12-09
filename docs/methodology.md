@@ -50,9 +50,9 @@ The following examples demonstrate how occupations (OCC2010 level) are assigned 
 
 | Category | Occupation | Wage group (Median hourly wage) | % STAR  | % employed full-time  | \# pathways in | \# pathways out |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Origin | Social and human service assistants | Middle-wage (\$23.12) | 47% | 86% | 3 ex) Waiters and waitresses ex) maids and housekeeping cleaners ex) receptionists and information clerks  | 4 ex) Counselors ex) Social workers ex) Probation officers and correctional treatment specialists |
-| Gateway | Bookkeeping, accounting, auditing clerks | Middle-wage (\$23.89) | 72% | 81% | 13 ex) Receptionists and information clerks ex) Library assistants, clerical  ex) Tellers | 18 ex) Procurement clerks ex) Human resources assistants, except payroll and timekeeping ex) Financial clerks, all other |
-| Destination | Database administrators | Upper-wage (\$50.37) | 21% | 97% | 4 ex) Web developers ex) Computer support specialists ex) Computer occupations, all other  | 1 ex) Software developers, applications and systems software |
-| Unclassified | Library technicians | Low (\$17.42) | 58% | 60% | 0 | 1 ex) Other education, training, and library workers |
+| Origin | Social and human service assistants | Middle-wage (\$23.12) | 47% | 86% | 3<br>ex) Waiters and waitresses<br>ex) maids and housekeeping cleaners<br>ex) receptionists and information clerks  | 4<br>ex) Counselors<br>ex) Social workers<br>ex) Probation officers and correctional treatment specialists |
+| Gateway | Bookkeeping, accounting, auditing clerks | Middle-wage (\$23.89) | 72% | 81% | 13<br>ex) Receptionists and information clerks<br>ex) Library assistants, clerical<br>ex) Tellers | 18<br>ex) Procurement clerks<br>ex) Human resources assistants, except payroll and timekeeping<br>ex) Financial clerks, all other |
+| Destination | Database administrators | Upper-wage (\$50.37) | 21% | 97% | 4<br>ex) Web developers<br>ex) Computer support specialists<br>ex) Computer occupations, all other  | 1<br>ex) Software developers, applications and systems software |
+| Unclassified | Library technicians | Low (\$17.42) | 58% | 60% | 0 | 1<br>ex) Other education, training, and library workers |
 
 [^1]:  The American Community Survey and Current Population Survey are conducted on a subset of the US population. The U.S. Census Bureau assigns a person-level weight to each survey respondent to approximate how many total people in the entire U.S. population each survey respondent represents. For more information, please refer to the IPUMS definitions of the [perwt](https://usa.ipums.org/usa-action/variables/perwt#description_section) and [asecwt](https://cps.ipums.org/cps-action/variables/ASECWT#codes_section) variables.
