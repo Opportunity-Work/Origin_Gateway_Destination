@@ -2,7 +2,7 @@
 
 Opportunity@Work's Origin / Gateway / Destination (OGD) classifications assign each U.S. occupation to a mobility category. The categories describe how each occupation connects to upwardly mobile career pathways for **STARs**, workers Skilled Through Alternative Routes. STARs are workers in the noninstitutionalized, civilian labor force, aged 25 and up, and who have a high school diploma or equivalent but no bachelor's degree.
 
-This repository contains the OGD classifications and corresponding data dictionaries for both the IPUMS OCC2010 and U.S. Bureau of Labor Statistics’ Standard Occupational Classification (SOC), released with our 2026 report *Changing Routes to Opportunity*. 
+This repository contains the OGD classifications and corresponding data dictionaries for both the IPUMS OCC2010 and U.S. Bureau of Labor Statistics’ Standard Occupational Classification (SOC), released with our 2026 report [*Changing Routes to Opportunity*(https://opportunityatwork.org/topics/reports/changing-routes-to-opportunity)]. 
 
 The crosswalk used to convert from OCC2010 to SOC is also provided (data/occ2010\_soc\_crosswalk.xlsx).
 
@@ -115,4 +115,4 @@ This research was conducted by the Research & Data Production team at Opportunit
 
 For questions, comments, or concerns about this repository, please contact connie@opportunityatwork.org.
 
-For broader questions about the "Changing Routes to Opportunity" report, please contact joseph@opportunityatwork.org, andrea@opportunityatwork.org, connie@opportunityatwork.org, or justin@opportunityatwork.org.
+For broader questions about the [*Changing Routes to Opportunity*(https://opportunityatwork.org/topics/reports/changing-routes-to-opportunity)] report, please contact joseph@opportunityatwork.org, andrea@opportunityatwork.org, connie@opportunityatwork.org, or justin@opportunityatwork.org.
